@@ -11,9 +11,9 @@ This is the first update so it includes some older information.
 
 Notable changes:
 
-The [`amp-access iframe-api`](https://github.com/ampproject/amphtml/tree/master/extensions/amp-access/1.0/iframe-api/README.md) has been ported to [`amp-subscriptions`](https://github.com/ampproject/amphtml/tree/master/extensions/amp-subscriptions) in response to [CMS vendor request](https://github.com/ampproject/amphtml/issues/21395)
+The [`amp-access iframe-api`](https://github.com/ampproject/amphtml/tree/master/extensions/amp-access/1.0/iframe-api/README.md) has been ported to [`amp-subscriptions`](https://github.com/ampproject/amphtml/tree/master/extensions/amp-subscriptions) in response to a [CMS vendor request](https://github.com/ampproject/amphtml/issues/21395)
 
-"Server Side"  access control is under development for Q2 or early Q3 launch. See [explainer](https://github.com/ampproject/wg-access-subscriptions/blob/master/content-encryption/explainer.md) for background on the protocol and design considerations and the [I2I issue](https://github.com/ampproject/amphtml/issues/21658) for status.
+"Server Side" paywall access control is under development for Q2 or early Q3 launch. See [explainer](https://github.com/ampproject/wg-access-subscriptions/blob/master/content-encryption/explainer.md) for background on the protocol and design considerations and the [I2I issue](https://github.com/ampproject/amphtml/issues/21658) for status.
 
 ## AMP Subscriptions Google
 
